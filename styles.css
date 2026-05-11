@@ -1,0 +1,14 @@
+.unirate-rate {
+	font-variant-numeric: tabular-nums;
+	border-bottom: 1px dotted var(--text-faint);
+	cursor: help;
+}
+
+.unirate-rate--pending {
+	opacity: 0.5;
+}
+
+.unirate-rate--error {
+	color: var(--text-error);
+	border-bottom-color: var(--text-error);
+}

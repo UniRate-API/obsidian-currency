@@ -1,0 +1,11 @@
+{
+	"id": "unirate-currency",
+	"name": "UniRate Currency",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "Inline live and historical currency exchange rates. Type `usd:eur` in a note to see the rate; type `usd:eur:100` to convert. 170+ currencies and crypto via UniRateAPI.",
+	"author": "UniRate-API",
+	"authorUrl": "https://unirateapi.com",
+	"fundingUrl": "https://unirateapi.com/pricing",
+	"isDesktopOnly": false
+}
